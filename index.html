@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rafli Ardi Saputra — Web Developer Pemula</title>
+
+    <script>
+        document.documentElement.classList.add('js');
+        try {
+            var t = localStorage.getItem('theme');
+            if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-theme', t);
+        } catch (e) {}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="progress" id="progress"></div>
+
+    <header class="nav" id="nav">
+    <div class="container nav__inner">
+        <a href="#home" class="logo">
+            <span class="logo__mark">RA</span>
+            <span class="logo__text">Rafli Ardi Saputra</span>
+        </a>
+
+        <nav class="nav__links" id="navLinks">
+            <a href="#about">Tentang</a>
+            <a href="#skills">Skill</a>
+            <a href="#projects">Project</a>
+            <a href="#experience">Pengalaman</a>
+        </nav>
+
+        <a href="#contact" class="btn btn--sm btn--primary">Hubungi Aku</a>
+    </div>
+</header>
+
+<header class="nav" id="nav">
+    <div class="container nav__inner">
+        <a href="#home" class="logo">
+            <span class="logo__mark">RA</span>
+            <span class="logo__text">Rafli Ardi Saputra</span>
+        </a>
+
+        <nav class="nav__links" id="navLinks">
+            <a href="#about">Tentang</a>
+            <a href="#skills">Skill</a>
+            <a href="#projects">Project</a>
+            <a href="#experience">Pengalaman</a>
+        </nav>
+
+        <div class="nav__actions">
+            <button class="icon-btn" id="themeToggle" type="button" aria-label="Ganti tema">
+                <span class="only-dark">☀️</span>
+                <span class="only-light">🌙</span>
+            </button>
+            <a href="mailto:raflialdi310@gmail.com" class="btn btn--sm btn--primary nav__cta">Hubungi Aku</a>
+            <button class="icon-btn nav__burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false">☰</button>
+        </div>
+    </div>
+</header>
+    <main>
+            <section class="hero" id="home">
+    <div class="container hero__text">
+                    <span class="badge">Terbuka untuk magang &amp; peluang kerja</span>
+        
+        <h1>
+            Hai, aku <span class="grad">Rafli Ardi Saputra</span><br>
+            <span class="hero__role">Web Developer Pemula</span>
+        </h1>
+
+        <p class="lead">Mahasiswa Ilmu Komputer yang suka membangun website dengan PHP.</p>
+        <p class="muted">Aku mahasiswa Ilmu Komputer di Universitas Esa Unggul yang sedang mendalami web development dengan PHP dan Laravel. Aku ingin menambah pengalaman kerja dan terus belajar hal baru.</p>
+
+        <div class="hero__cta">
+            <a href="#projects" class="btn btn--primary">Lihat Project</a>
+            <a href="cv/CV-Rafli-Ardi-Saputra.pdf" class="btn btn--ghost">Unduh CV</a>
+        </div>
+
+        <ul class="socials">
+                            <li><a href="mailto:raflialdi310@gmail.com" target="_blank" rel="noopener">Email</a></li>
+                    </ul>
+    </div>
+</section>    <section class="section" id="about">
+    <div class="container about">
+        <div>
+            <p class="eyebrow">Tentang Aku</p>
+            <h2>Developer yang peduli pada <span class="grad">detail</span>.</h2>
+        </div>
+
+        <div class="about__body">
+                            <p>Aku Rafli, mahasiswa Ilmu Komputer di Universitas Esa Unggul, Tangerang. Sebelumnya aku menempuh pendidikan MTs dan MA di Pondok Pesantren Daar el Qolam, tempat aku belajar disiplin dan hidup bersama banyak orang.</p>
+                            <p>Aku terbiasa bekerja dalam tim dan pernah membuat website menggunakan PHP. Sekarang aku mendalami Laravel dan ingin mendapatkan pengalaman kerja sambil belajar hal baru di dunia pengembangan web.</p>
+            
+            <p class="about__loc">📍 Tangerang, Banten</p>
+
+            <div class="chips">
+                                    <span class="chip">PHP</span>
+                                    <span class="chip">Laravel</span>
+                                    <span class="chip">Microsoft Office</span>
+                                    <span class="chip">Kerja Tim</span>
+                            </div>
+        </div>
+    </div>
+</section>    <section class="section" id="skills">
+    <div class="container">
+        <div class="section__head">
+            <p class="eyebrow">Keahlian</p>
+            <h2>Tools &amp; teknologi yang aku pakai</h2>
+        </div>
+
+        <div class="skills">
+                            <div class="card skill-group">
+                    <h3>Web Development</h3>
+
+                                            <div class="skill">
+                            <div class="skill__top">
+                                <span>PHP</span>
+                                <span class="muted">65%</span>
+                            </div>
+                            <div class="bar"><i style="--w: 65%"></i></div>
+                        </div>
+                                            <div class="skill">
+                            <div class="skill__top">
+                                <span>Laravel</span>
+                                <span class="muted">50%</span>
+                            </div>
+                            <div class="bar"><i style="--w: 50%"></i></div>
+                        </div>
+                                    </div>
+                            <div class="card skill-group">
+                    <h3>Aplikasi</h3>
+
+                                            <div class="skill">
+                            <div class="skill__top">
+                                <span>Microsoft Office</span>
+                                <span class="muted">60%</span>
+                            </div>
+                            <div class="bar"><i style="--w: 60%"></i></div>
+                        </div>
+                                    </div>
+                            <div class="card skill-group">
+                    <h3>Soft Skill</h3>
+
+                                            <div class="skill">
+                            <div class="skill__top">
+                                <span>Kerja Sama Tim</span>
+                                <span class="muted">85%</span>
+                            </div>
+                            <div class="bar"><i style="--w: 85%"></i></div>
+                        </div>
+                                            <div class="skill">
+                            <div class="skill__top">
+                                <span>Semangat Belajar Baru</span>
+                                <span class="muted">90%</span>
+                            </div>
+                            <div class="bar"><i style="--w: 90%"></i></div>
+                        </div>
+                                    </div>
+                    </div>
+    </div>
+</section>    <section class="section" id="projects">
+    <div class="container">
+        <div class="section__head">
+            <p class="eyebrow">Portofolio</p>
+            <h2>Project pilihan</h2>
+        </div>
+
+                        
+        <div class="projects" id="projectGrid">
+                            <article class="project card" data-category="Website">
+                    <div class="project__thumb" style="--g1: #6366f1; --g2: #22d3ee">
+                        <span class="project__num">01</span>
+                        <span class="project__cat">Website</span>
+                    </div>
+
+                    <div class="project__body">
+                        <h3>Website Portofolio Pribadi</h3>
+                        <p class="muted">Website portofolio yang dibangun dengan Laravel dan Blade, dengan tampilan modern, mode gelap/terang, dan form kontak.</p>
+
+                        <div class="chips chips--sm">
+                                                            <span class="chip">Laravel</span>
+                                                            <span class="chip">Blade</span>
+                                                            <span class="chip">CSS</span>
+                                                    </div>
+
+                        <div class="project__links">
+        </div>
+                    </div>
+                </article>
+                    </div>
+    </div>
+</section>    <section class="section" id="experience">
+    <div class="container">
+        <div class="section__head">
+            <p class="eyebrow">Perjalanan</p>
+            <h2>Pengalaman &amp; pendidikan</h2>
+        </div>
+
+        <ol class="timeline">
+                            <li class="timeline__item">
+                    <span class="timeline__dot"></span>
+                    <div class="card">
+                        <span class="timeline__period">Sep 2024 — Sekarang</span>
+                        <h3>Kuliah Ilmu Komputer</h3>
+                        <p class="timeline__company">Universitas Esa Unggul, Tangerang</p>
+                        <p class="muted">Sedang menempuh kuliah di Universitas Esa Unggul Citra Raya Tangerang dengan jurusan Ilmu Komputer.</p>
+                    </div>
+                </li>
+                            <li class="timeline__item">
+                    <span class="timeline__dot"></span>
+                    <div class="card">
+                        <span class="timeline__period">Jul 2021 — Mar 2024</span>
+                        <h3>MA Daar el Qolam</h3>
+                        <p class="timeline__company">Pondok Pesantren Daar el Qolam, Tangerang</p>
+                        <p class="muted">Pendidikan menengah atas di lingkungan pesantren.</p>
+                    </div>
+                </li>
+                            <li class="timeline__item">
+                    <span class="timeline__dot"></span>
+                    <div class="card">
+                        <span class="timeline__period">Jul 2018 — Jun 2021</span>
+                        <h3>MTs Daar el Qolam</h3>
+                        <p class="timeline__company">Pondok Pesantren Daar el Qolam, Tangerang</p>
+                        <p class="muted">Pendidikan menengah pertama di lingkungan pesantren.</p>
+                    </div>
+                </li>
+                    </ol>
+    </div>
+</section>    </main>
+
+    <script src="./js/main.js" defer></script>
+</body>
+</html>
